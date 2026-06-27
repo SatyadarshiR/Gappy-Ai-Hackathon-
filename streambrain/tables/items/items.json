@@ -1,0 +1,11 @@
+{
+  "name": "items",
+  "primary_key_column": "id",
+  "enable_rls": false,
+  "visibility": "POD",
+  "columns": [
+    { "name": "title", "type": "TEXT", "required": true, "max_length": 240 },
+    { "name": "status", "type": "ENUM", "required": true, "default": "open", "options": ["open", "in_progress", "done"] }
+  ],
+  "config": {}
+}
